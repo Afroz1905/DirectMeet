@@ -5,12 +5,11 @@ export default function LandingPage() {
 
 
     const router = useNavigate();
-
     return (
         <div className='landingPageContainer'>
             <nav>
                 <div className='navHeader'>
-                    <h2 style={{ color: "#fcd9b8", textShadow: "1px 1px 2px rgb(252, 254, 254)" }}>Zoomify</h2>
+                    <h2 style={{ color: "#fcd9b8", textShadow: "1px 1px 2px rgb(252, 254, 254)" }}>DirectMeet</h2>
                 </div>
                 <div className='navlist'>
                     <p onClick={() => {
@@ -34,7 +33,7 @@ export default function LandingPage() {
                 <div>
                     <h1><span style={{ color: "#fcd9b8", textShadow: "1px 1px 2px #fcd9b8" }}>Connect</span> with your loved Ones</h1>
 
-                    <p>Cover a distance by Zoomify</p>
+                    <p>Cover a distance by DirectMeet</p>
                     <div role='button'>
                         <Link to={"/auth"}>Get Started</Link>
                     </div>

@@ -7,13 +7,10 @@ import RestoreIcon from '@mui/icons-material/Restore';
 import { AuthContext } from '../contexts/AuthContext';
 
 function HomeComponent() {
-
-
     let navigate = useNavigate();
     const [meetingCode, setMeetingCode] = useState("");
-
-
     const {addToUserHistory} = useContext(AuthContext);
+    
     let handleJoinVideoCall = async () => {
         await addToUserHistory(meetingCode)
         navigate(`/${meetingCode}`)

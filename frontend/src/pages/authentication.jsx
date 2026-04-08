@@ -5,7 +5,7 @@ import CssBaseline from '@mui/material/CssBaseline';
 import TextField from '@mui/material/TextField';
 import Paper from '@mui/material/Paper';
 import Box from '@mui/material/Box';
-import Grid from '@mui/material/Grid'; // ✅ FIXED
+import Grid from '@mui/material/Grid'; 
 import LockOutlinedIcon from '@mui/icons-material/LockOutlined';
 import { createTheme, ThemeProvider } from '@mui/material/styles';
 import { AuthContext } from '../contexts/AuthContext';
@@ -53,7 +53,7 @@ export default function Authentication() {
     sx={{
       flex: 7,
       height: '100vh', // important!
- backgroundImage: `url(https://picsum.photos/1600/900?random=${Date.now()})`,       backgroundRepeat: 'no-repeat',
+ backgroundImage: `url(https://picsum.photos/1600/900?random=${Date.now()})`, backgroundRepeat: 'no-repeat',
       backgroundSize: 'cover',
       backgroundPosition: 'center',
     }}

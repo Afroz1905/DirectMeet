@@ -8,13 +8,8 @@ import HomeIcon from '@mui/icons-material/Home';
 
 import { IconButton } from '@mui/material';
 export default function History() {
-
-
   const { getHistoryOfUser } = useContext(AuthContext);
-
   const [meetings, setMeetings] = useState([])
-
-
   const routeTo = useNavigate(); 
 
   useEffect(() => {
@@ -23,7 +18,7 @@ export default function History() {
         const history = await getHistoryOfUser();
         setMeetings(history);
       } catch {
-        // IMPLEMENT SNACKBAR
+       
       }
     }
 
@@ -63,8 +58,6 @@ export default function History() {
           </Card>
         </React.Fragment>
       ))}
-
-
     </div>
   )
 }

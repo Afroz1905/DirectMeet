@@ -14,18 +14,11 @@ const client = axios.create({
     baseURL: `${server}/api/v1/users`
 })
 
-
-
 export const AuthProvider = ({ children }) => {
 
     const authContext = useContext(AuthContext);
-
-
     const [userData, setUserData] = useState(authContext);
-
-
     const router = useNavigate();
-
     const handleRegister = async (name, username, password) => {
         try {
             let request = await client.post("/register", {
@@ -33,8 +26,6 @@ export const AuthProvider = ({ children }) => {
                 username: username,
                 password: password
             })
-
-
             if (request.status === httpStatus.CREATED) {
                 return request.data.message;
             }
@@ -75,7 +66,6 @@ export const AuthProvider = ({ children }) => {
             throw err;
         }
     }
-
     const addToUserHistory = async (meetingCode) => {
         try {
             let request = await client.post("/add_to_activity", {
@@ -87,8 +77,6 @@ export const AuthProvider = ({ children }) => {
             throw e;
         }
     }
-
-
     const data = {
         userData, setUserData, addToUserHistory, getHistoryOfUser, handleRegister, handleLogin
     }
